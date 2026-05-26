@@ -1,0 +1,6 @@
+{
+  "name": "ChartGPT",
+  "description": "An AI conversational workspace specializing in rich data visualization, turning text and CSV data into interactive charts and dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
